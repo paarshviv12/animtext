@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Registration</title>
+    <style>
+        :required{
+            border-color: red;
+        }
+    </style>
+</head>
+<body>
+<h1>Registration Form</h1>
+<form>
+    Full Name:<br>
+    <input type="text" required>
+    <br><br>
+    Email:<br>
+    <input type="email" placeholder="enter email" value="xyz@gmail.com" required>
+    <br><br>
+    Password:<br>
+    <input type="password" placeholder="enter password" required>
+    <br><br>
+    Gender:<br>
+    <select required>
+        <option value="">Select</option>
+        <option>Male</option>
+        <option>Female</option>
+        <option>Others</option>
+    </select>
+    <br><br>
+    Mobile Number:<br>
+    <input type="text" id="mobile"
+           placeholder="enter mobile number"
+           pattern="[0-9]{10}"
+           required>
+    <br><br>
+    <input type="submit" value="Register">
+</form>
+</body>
+</html>
